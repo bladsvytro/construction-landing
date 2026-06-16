@@ -1,0 +1,17 @@
+{
+  "name": "СтройРесурс — ремонт под ключ",
+  "short_name": "СтройРесурс",
+  "description": "Ремонт квартир, домов и офисов под ключ. Бесплатный замер за 24 часа.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e8590c",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e8590c'/%3E%3Cpath d='M9 22V13l7-4 7 4v9h-5v-6h-4v6z' fill='white'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
